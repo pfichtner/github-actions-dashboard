@@ -1,6 +1,83 @@
 [
   {
     "conclusion": "success",
+    "createdAt": "2026-11-28T16:35:15Z",
+    "databaseId": 46165949297,
+    "event": "pull_request",
+    "headBranch": "fix/boxed-null-canonical-match",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/espressomachine/actions/runs/46165949297",
+    "workflowName": "CI",
+    "repository": "pfichtner/espressomachine"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-11-28T16:19:48Z",
+    "databaseId": 46164560570,
+    "event": "push",
+    "headBranch": "fix/boxed-null-canonical-match",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/espressomachine/actions/runs/46164560570",
+    "workflowName": "CI",
+    "repository": "pfichtner/espressomachine"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-11-28T13:31:49Z",
+    "databaseId": 46150062979,
+    "event": "pull_request",
+    "headBranch": "renovate/ws-8.x-lockfile",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/virtualavr/actions/runs/46150062979",
+    "workflowName": "Docker Image CI",
+    "repository": "pfichtner/virtualavr"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-11-28T13:31:44Z",
+    "databaseId": 46150056078,
+    "event": "push",
+    "headBranch": "renovate/ws-8.x-lockfile",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/virtualavr/actions/runs/46150056078",
+    "workflowName": "Docker Image CI",
+    "repository": "pfichtner/virtualavr"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-11-28T13:30:50Z",
+    "databaseId": 46149977852,
+    "event": "schedule",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/virtualavr/actions/runs/46149977852",
+    "workflowName": "Renovate",
+    "repository": "pfichtner/virtualavr"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-11-28T12:29:58Z",
+    "databaseId": 46144949105,
+    "event": "schedule",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/46144949105",
+    "workflowName": "Update Freetz-NG Prerequisites",
+    "repository": "pfichtner/pfichtner-freetz"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-11-28T09:36:21Z",
+    "databaseId": 46131254436,
+    "event": "schedule",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/46131254436",
+    "workflowName": "Cleanup untagged GHCR images",
+    "repository": "pfichtner/pfichtner-freetz"
+  },
+  {
+    "conclusion": "success",
     "createdAt": "2026-11-28T01:22:43Z",
     "databaseId": 46092803426,
     "event": "push",
@@ -63,17 +140,6 @@
     "status": "completed",
     "url": "https://github.com/pfichtner/virtualavr/actions/runs/46014306596",
     "workflowName": "Docker Image CI",
-    "repository": "pfichtner/virtualavr"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-11-27T14:14:53Z",
-    "databaseId": 46014181501,
-    "event": "schedule",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/virtualavr/actions/runs/46014181501",
-    "workflowName": "Renovate",
     "repository": "pfichtner/virtualavr"
   },
   {
@@ -144,17 +210,6 @@
   },
   {
     "conclusion": "success",
-    "createdAt": "2026-11-27T07:58:45Z",
-    "databaseId": 45962185195,
-    "event": "push",
-    "headBranch": "fix/teavm-0.17.0-boxing-collision",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/espressomachine/actions/runs/45962185195",
-    "workflowName": "CI",
-    "repository": "pfichtner/espressomachine"
-  },
-  {
-    "conclusion": "success",
     "createdAt": "2026-11-27T04:44:34Z",
     "databaseId": 45941696617,
     "event": "dynamic",
@@ -185,17 +240,6 @@
     "url": "https://github.com/pfichtner/pacto/actions/runs/45941696677",
     "workflowName": "Dependabot Updates",
     "repository": "pfichtner/pacto"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-11-27T04:44:34Z",
-    "databaseId": 45941696859,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/espressomachine/actions/runs/45941696859",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/espressomachine"
   },
   {
     "conclusion": "success",
@@ -273,28 +317,6 @@
     "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/45937656554",
     "workflowName": "Dependabot Updates",
     "repository": "pfichtner/pfichtner-freetz"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-11-27T04:03:01Z",
-    "databaseId": 45937639097,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/virtualavr/actions/runs/45937639097",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/virtualavr"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-11-27T04:03:01Z",
-    "databaseId": 45937639113,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/virtualavr/actions/runs/45937639113",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/virtualavr"
   },
   {
     "conclusion": "success",
@@ -507,17 +529,6 @@
   },
   {
     "conclusion": "success",
-    "createdAt": "2026-11-26T04:03:03Z",
-    "databaseId": 45752718218,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/45752718218",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/pfichtner-freetz"
-  },
-  {
-    "conclusion": "success",
     "createdAt": "2026-11-26T03:25:46Z",
     "databaseId": 45748851733,
     "event": "pull_request",
@@ -592,16 +603,5 @@
     "url": "https://github.com/pfichtner/pfichtner-freetz-vagrantbox/actions/runs/45695742806",
     "workflowName": "Update Vagrant Box",
     "repository": "pfichtner/pfichtner-freetz-vagrantbox"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-11-25T13:39:52Z",
-    "databaseId": 45625891394,
-    "event": "schedule",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/45625891394",
-    "workflowName": "Update Freetz-NG Prerequisites",
-    "repository": "pfichtner/pfichtner-freetz"
   }
 ]
