@@ -1,6 +1,61 @@
 [
   {
     "conclusion": "success",
+    "createdAt": "2026-11-29T03:21:07Z",
+    "databaseId": 46219962264,
+    "event": "pull_request",
+    "headBranch": "fix/boxed-null-canonical-match",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/espressomachine/actions/runs/46219962264",
+    "workflowName": "CI",
+    "repository": "pfichtner/espressomachine"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-11-29T03:21:05Z",
+    "databaseId": 46219959718,
+    "event": "push",
+    "headBranch": "fix/boxed-null-canonical-match",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/espressomachine/actions/runs/46219959718",
+    "workflowName": "CI",
+    "repository": "pfichtner/espressomachine"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-11-29T02:51:59Z",
+    "databaseId": 46217748420,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/usb-traffic-light-mqtt-bridge/actions/runs/46217748420",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/usb-traffic-light-mqtt-bridge"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-11-29T02:51:59Z",
+    "databaseId": 46217748472,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/usb-traffic-light-mqtt-bridge/actions/runs/46217748472",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/usb-traffic-light-mqtt-bridge"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-11-29T02:51:59Z",
+    "databaseId": 46217748651,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/usb-traffic-light-mqtt-bridge/actions/runs/46217748651",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/usb-traffic-light-mqtt-bridge"
+  },
+  {
+    "conclusion": "success",
     "createdAt": "2026-11-28T16:35:15Z",
     "databaseId": 46165949297,
     "event": "pull_request",
@@ -185,28 +240,6 @@
     "url": "https://github.com/pfichtner/log4shell-hunter/actions/runs/45998196489",
     "workflowName": "Scorecard supply-chain security",
     "repository": "pfichtner/log4shell-hunter"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-11-27T08:07:24Z",
-    "databaseId": 45963250835,
-    "event": "push",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/espressomachine/actions/runs/45963250835",
-    "workflowName": "CI",
-    "repository": "pfichtner/espressomachine"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-11-27T07:58:48Z",
-    "databaseId": 45962190476,
-    "event": "pull_request",
-    "headBranch": "fix/teavm-0.17.0-boxing-collision",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/espressomachine/actions/runs/45962190476",
-    "workflowName": "CI",
-    "repository": "pfichtner/espressomachine"
   },
   {
     "conclusion": "success",
@@ -449,159 +482,5 @@
     "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/45827611165",
     "workflowName": "Update Freetz-NG Prerequisites",
     "repository": "pfichtner/pfichtner-freetz"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-11-26T04:45:38Z",
-    "databaseId": 45757236050,
-    "event": "pull_request",
-    "headBranch": "dependabot/maven/org.codehaus.mojo-flatten-maven-plugin-1.10.0",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/pacto/actions/runs/45757236050",
-    "workflowName": "Java CI with Maven",
-    "repository": "pfichtner/pacto"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-11-26T04:45:33Z",
-    "databaseId": 45757226771,
-    "event": "push",
-    "headBranch": "dependabot/maven/org.codehaus.mojo-flatten-maven-plugin-1.10.0",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/pacto/actions/runs/45757226771",
-    "workflowName": "Java CI with Maven",
-    "repository": "pfichtner/pacto"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-11-26T04:44:43Z",
-    "databaseId": 45757136307,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/pfichtner-freetz-vagrantbox/actions/runs/45757136307",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/pfichtner-freetz-vagrantbox"
-  },
-  {
-    "conclusion": "failure",
-    "createdAt": "2026-11-26T04:04:47Z",
-    "databaseId": 45752899294,
-    "event": "push",
-    "headBranch": "dependabot/maven/com.approvaltests-approvaltests-32.2.0",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/jsipdialer/actions/runs/45752899294",
-    "workflowName": "GraalVM Native Image builds",
-    "repository": "pfichtner/jsipdialer"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-11-26T04:03:41Z",
-    "databaseId": 45752786451,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/jsipdialer/actions/runs/45752786451",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/jsipdialer"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-11-26T04:03:30Z",
-    "databaseId": 45752766294,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/mqtt-machine-state/actions/runs/45752766294",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/mqtt-machine-state"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-11-26T04:03:30Z",
-    "databaseId": 45752766306,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/mqtt-machine-state/actions/runs/45752766306",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/mqtt-machine-state"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-11-26T03:25:46Z",
-    "databaseId": 45748851733,
-    "event": "pull_request",
-    "headBranch": "dependabot/maven/org.codehaus.mojo-flatten-maven-plugin-1.10.0",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/vaadoo/actions/runs/45748851733",
-    "workflowName": "Java CI with Maven",
-    "repository": "pfichtner/vaadoo"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-11-25T23:00:57Z",
-    "databaseId": 45717978213,
-    "event": "push",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/ar7json/actions/runs/45717978213",
-    "workflowName": "Build",
-    "repository": "pfichtner/ar7json"
-  },
-  {
-    "conclusion": "failure",
-    "createdAt": "2026-11-25T22:12:27Z",
-    "databaseId": 45711211142,
-    "event": "push",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/ar7json/actions/runs/45711211142",
-    "workflowName": "Build",
-    "repository": "pfichtner/ar7json"
-  },
-  {
-    "conclusion": "failure",
-    "createdAt": "2026-11-25T22:12:01Z",
-    "databaseId": 45711147621,
-    "event": "push",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/ar7json/actions/runs/45711147621",
-    "workflowName": "Build",
-    "repository": "pfichtner/ar7json"
-  },
-  {
-    "conclusion": "failure",
-    "createdAt": "2026-11-25T22:11:35Z",
-    "databaseId": 45711084485,
-    "event": "push",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/ar7json/actions/runs/45711084485",
-    "workflowName": "Build",
-    "repository": "pfichtner/ar7json"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-11-25T22:08:13Z",
-    "databaseId": 45710597236,
-    "event": "pull_request",
-    "headBranch": "dependabot/cargo/clap_mangen-0.3.4",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/ar7json/actions/runs/45710597236",
-    "workflowName": "Build",
-    "repository": "pfichtner/ar7json"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-11-25T20:31:16Z",
-    "databaseId": 45695742806,
-    "event": "schedule",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/pfichtner-freetz-vagrantbox/actions/runs/45695742806",
-    "workflowName": "Update Vagrant Box",
-    "repository": "pfichtner/pfichtner-freetz-vagrantbox"
   }
 ]
