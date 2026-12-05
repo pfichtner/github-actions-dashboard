@@ -1,19 +1,6 @@
 [
   {
     "author": {
-      "is_bot": true,
-      "login": "app/dependabot"
-    },
-    "baseRefName": "main",
-    "createdAt": "2026-11-26T04:45:26Z",
-    "headRefName": "dependabot/maven/com.approvaltests-approvaltests-32.2.0",
-    "number": 171,
-    "title": "Bump com.approvaltests:approvaltests from 31.2.0 to 32.2.0",
-    "url": "https://github.com/pfichtner/pacto/pull/171",
-    "repository": "pfichtner/pacto"
-  },
-  {
-    "author": {
       "id": "MDQ6VXNlcjE5NTg0ODU=",
       "is_bot": false,
       "login": "pfichtner",
