@@ -1,6 +1,83 @@
 [
   {
     "conclusion": "success",
+    "createdAt": "2026-12-10T01:37:08Z",
+    "databaseId": 48449878850,
+    "event": "schedule",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/pfichtner-freetz-vagrantbox/actions/runs/48449878850",
+    "workflowName": "Update Vagrant Box",
+    "repository": "pfichtner/pfichtner-freetz-vagrantbox"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-09T21:24:47Z",
+    "databaseId": 48408815285,
+    "event": "push",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/espressomachine/actions/runs/48408815285",
+    "workflowName": "CI",
+    "repository": "pfichtner/espressomachine"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-09T18:19:58Z",
+    "databaseId": 48372508693,
+    "event": "schedule",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/virtualavr/actions/runs/48372508693",
+    "workflowName": "Renovate",
+    "repository": "pfichtner/virtualavr"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-09T17:26:39Z",
+    "databaseId": 48361692608,
+    "event": "schedule",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/48361692608",
+    "workflowName": "Update Freetz-NG Prerequisites",
+    "repository": "pfichtner/pfichtner-freetz"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-09T12:28:36Z",
+    "databaseId": 48301965304,
+    "event": "push",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/espressomachine/actions/runs/48301965304",
+    "workflowName": "CI",
+    "repository": "pfichtner/espressomachine"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-09T11:59:52Z",
+    "databaseId": 48297018195,
+    "event": "pull_request",
+    "headBranch": "dependabot/maven/teavm-backend/llvm/teavm.version-0.17.1",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/espressomachine/actions/runs/48297018195",
+    "workflowName": "CI",
+    "repository": "pfichtner/espressomachine"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-09T11:59:48Z",
+    "databaseId": 48297008437,
+    "event": "push",
+    "headBranch": "dependabot/maven/teavm-backend/llvm/teavm.version-0.17.1",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/espressomachine/actions/runs/48297008437",
+    "workflowName": "CI",
+    "repository": "pfichtner/espressomachine"
+  },
+  {
+    "conclusion": "success",
     "createdAt": "2026-12-09T10:32:44Z",
     "databaseId": 48282220540,
     "event": "dynamic",
@@ -53,39 +130,6 @@
     "url": "https://github.com/pfichtner/pacto/actions/runs/48230690035",
     "workflowName": "Dependabot Updates",
     "repository": "pfichtner/pacto"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-09T04:43:59Z",
-    "databaseId": 48230689631,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/espressomachine/actions/runs/48230689631",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/espressomachine"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-09T04:43:59Z",
-    "databaseId": 48230689647,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/espressomachine/actions/runs/48230689647",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/espressomachine"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-09T04:43:59Z",
-    "databaseId": 48230689653,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/espressomachine/actions/runs/48230689653",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/espressomachine"
   },
   {
     "conclusion": "success",
@@ -297,17 +341,6 @@
     "repository": "pfichtner/testtypes"
   },
   {
-    "conclusion": "failure",
-    "createdAt": "2026-12-08T04:44:43Z",
-    "databaseId": 47988885458,
-    "event": "pull_request",
-    "headBranch": "dependabot/maven/teavm-backend/llvm/teavm.version-0.17.1",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/espressomachine/actions/runs/47988885458",
-    "workflowName": "CI",
-    "repository": "pfichtner/espressomachine"
-  },
-  {
     "conclusion": "success",
     "createdAt": "2026-12-08T04:43:56Z",
     "databaseId": 47988790132,
@@ -405,17 +438,6 @@
     "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/47983419854",
     "workflowName": "Dependabot Updates",
     "repository": "pfichtner/pfichtner-freetz"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-08T04:02:12Z",
-    "databaseId": 47983401574,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/virtualavr/actions/runs/47983401574",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/virtualavr"
   },
   {
     "conclusion": "success",
@@ -526,17 +548,6 @@
     "url": "https://github.com/pfichtner/jsipdialer/actions/runs/47746576385",
     "workflowName": "Dependabot Updates",
     "repository": "pfichtner/jsipdialer"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-07T04:02:43Z",
-    "databaseId": 47746447747,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/47746447747",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/pfichtner-freetz"
   },
   {
     "conclusion": "success",
