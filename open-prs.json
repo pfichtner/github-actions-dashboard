@@ -1,6 +1,73 @@
 [
   {
     "author": {
+      "is_bot": true,
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "createdAt": "2026-12-11T04:03:33Z",
+    "headRefName": "dependabot/maven/org.apache.maven-apache-maven-3.10.3",
+    "number": 190,
+    "title": "Bump org.apache.maven:apache-maven from 3.10.2 to 3.10.3",
+    "url": "https://github.com/pfichtner/jsipdialer/pull/190",
+    "repository": "pfichtner/jsipdialer"
+  },
+  {
+    "author": {
+      "is_bot": true,
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "createdAt": "2026-12-11T04:02:31Z",
+    "headRefName": "dependabot/maven/org.apache.maven-apache-maven-3.10.3",
+    "number": 642,
+    "title": "build(deps): bump org.apache.maven:apache-maven from 3.10.2 to 3.10.3",
+    "url": "https://github.com/pfichtner/log4shell-hunter/pull/642",
+    "repository": "pfichtner/log4shell-hunter"
+  },
+  {
+    "author": {
+      "is_bot": true,
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "createdAt": "2026-12-11T04:02:20Z",
+    "headRefName": "dependabot/maven/org.apache.maven-apache-maven-3.10.3",
+    "number": 603,
+    "title": "Bump org.apache.maven:apache-maven from 3.10.2 to 3.10.3",
+    "url": "https://github.com/pfichtner/testtypes/pull/603",
+    "repository": "pfichtner/testtypes"
+  },
+  {
+    "author": {
+      "is_bot": true,
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "createdAt": "2026-12-11T03:24:39Z",
+    "headRefName": "dependabot/maven/org.apache.maven-apache-maven-3.10.3",
+    "number": 161,
+    "title": "Bump org.apache.maven:apache-maven from 3.10.2 to 3.10.3",
+    "url": "https://github.com/pfichtner/vaadoo/pull/161",
+    "repository": "pfichtner/vaadoo"
+  },
+  {
+    "author": {
+      "id": "MDQ6VXNlcjE5NTg0ODU=",
+      "is_bot": false,
+      "login": "pfichtner",
+      "name": "Peter Fichtner"
+    },
+    "baseRefName": "main",
+    "createdAt": "2026-12-10T23:42:10Z",
+    "headRefName": "feat/hardware-components",
+    "number": 477,
+    "title": "Feat/hardware components",
+    "url": "https://github.com/pfichtner/virtualavr/pull/477",
+    "repository": "pfichtner/virtualavr"
+  },
+  {
+    "author": {
       "id": "MDQ6VXNlcjE5NTg0ODU=",
       "is_bot": false,
       "login": "pfichtner",
