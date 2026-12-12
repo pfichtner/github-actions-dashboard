@@ -5,12 +5,12 @@
       "login": "app/dependabot"
     },
     "baseRefName": "main",
-    "createdAt": "2026-12-11T04:03:33Z",
-    "headRefName": "dependabot/maven/org.apache.maven-apache-maven-3.10.3",
-    "number": 190,
-    "title": "Bump org.apache.maven:apache-maven from 3.10.2 to 3.10.3",
-    "url": "https://github.com/pfichtner/jsipdialer/pull/190",
-    "repository": "pfichtner/jsipdialer"
+    "createdAt": "2026-12-12T01:22:16Z",
+    "headRefName": "dependabot/maven/org.eclipse.jdt-org.eclipse.jdt.core-3.48.0",
+    "number": 26,
+    "title": "chore(deps): bump org.eclipse.jdt:org.eclipse.jdt.core from 3.47.0 to 3.48.0",
+    "url": "https://github.com/pfichtner/java-refactoring-mcp/pull/26",
+    "repository": "pfichtner/java-refactoring-mcp"
   },
   {
     "author": {
@@ -18,12 +18,12 @@
       "login": "app/dependabot"
     },
     "baseRefName": "main",
-    "createdAt": "2026-12-11T04:02:31Z",
-    "headRefName": "dependabot/maven/org.apache.maven-apache-maven-3.10.3",
-    "number": 642,
-    "title": "build(deps): bump org.apache.maven:apache-maven from 3.10.2 to 3.10.3",
-    "url": "https://github.com/pfichtner/log4shell-hunter/pull/642",
-    "repository": "pfichtner/log4shell-hunter"
+    "createdAt": "2026-12-12T01:22:07Z",
+    "headRefName": "dependabot/maven/org.eclipse.platform-org.eclipse.equinox.common-3.21.100",
+    "number": 25,
+    "title": "chore(deps): bump org.eclipse.platform:org.eclipse.equinox.common from 3.21.0 to 3.21.100",
+    "url": "https://github.com/pfichtner/java-refactoring-mcp/pull/25",
+    "repository": "pfichtner/java-refactoring-mcp"
   },
   {
     "author": {
@@ -31,25 +31,12 @@
       "login": "app/dependabot"
     },
     "baseRefName": "main",
-    "createdAt": "2026-12-11T04:02:20Z",
-    "headRefName": "dependabot/maven/org.apache.maven-apache-maven-3.10.3",
-    "number": 603,
-    "title": "Bump org.apache.maven:apache-maven from 3.10.2 to 3.10.3",
-    "url": "https://github.com/pfichtner/testtypes/pull/603",
-    "repository": "pfichtner/testtypes"
-  },
-  {
-    "author": {
-      "is_bot": true,
-      "login": "app/dependabot"
-    },
-    "baseRefName": "main",
-    "createdAt": "2026-12-11T03:24:39Z",
-    "headRefName": "dependabot/maven/org.apache.maven-apache-maven-3.10.3",
-    "number": 161,
-    "title": "Bump org.apache.maven:apache-maven from 3.10.2 to 3.10.3",
-    "url": "https://github.com/pfichtner/vaadoo/pull/161",
-    "repository": "pfichtner/vaadoo"
+    "createdAt": "2026-12-12T01:22:02Z",
+    "headRefName": "dependabot/maven/org.eclipse.platform-org.eclipse.text-3.14.900",
+    "number": 24,
+    "title": "chore(deps): bump org.eclipse.platform:org.eclipse.text from 3.14.800 to 3.14.900",
+    "url": "https://github.com/pfichtner/java-refactoring-mcp/pull/24",
+    "repository": "pfichtner/java-refactoring-mcp"
   },
   {
     "author": {
