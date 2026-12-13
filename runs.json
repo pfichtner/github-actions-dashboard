@@ -1,5 +1,115 @@
 [
   {
+    "conclusion": "success",
+    "createdAt": "2026-12-13T02:51:09Z",
+    "databaseId": 49058484406,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/usb-traffic-light-mqtt-bridge/actions/runs/49058484406",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/usb-traffic-light-mqtt-bridge"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-13T02:51:09Z",
+    "databaseId": 49058484527,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/usb-traffic-light-mqtt-bridge/actions/runs/49058484527",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/usb-traffic-light-mqtt-bridge"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-13T02:51:09Z",
+    "databaseId": 49058484552,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/usb-traffic-light-mqtt-bridge/actions/runs/49058484552",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/usb-traffic-light-mqtt-bridge"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-12T20:40:50Z",
+    "databaseId": 49023696366,
+    "event": "pull_request",
+    "headBranch": "feat/hardware-components",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/virtualavr/actions/runs/49023696366",
+    "workflowName": "Docker Image CI",
+    "repository": "pfichtner/virtualavr"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-12T20:40:48Z",
+    "databaseId": 49023691775,
+    "event": "push",
+    "headBranch": "feat/hardware-components",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/virtualavr/actions/runs/49023691775",
+    "workflowName": "Docker Image CI",
+    "repository": "pfichtner/virtualavr"
+  },
+  {
+    "conclusion": "failure",
+    "createdAt": "2026-12-12T20:16:28Z",
+    "databaseId": 49021220339,
+    "event": "pull_request",
+    "headBranch": "feat/hardware-components",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/virtualavr/actions/runs/49021220339",
+    "workflowName": "Docker Image CI",
+    "repository": "pfichtner/virtualavr"
+  },
+  {
+    "conclusion": "failure",
+    "createdAt": "2026-12-12T20:16:23Z",
+    "databaseId": 49021213382,
+    "event": "push",
+    "headBranch": "feat/hardware-components",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/virtualavr/actions/runs/49021213382",
+    "workflowName": "Docker Image CI",
+    "repository": "pfichtner/virtualavr"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-12T20:00:37Z",
+    "databaseId": 49019579660,
+    "event": "schedule",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/virtualavr/actions/runs/49019579660",
+    "workflowName": "Renovate",
+    "repository": "pfichtner/virtualavr"
+  },
+  {
+    "conclusion": "failure",
+    "createdAt": "2026-12-12T19:00:45Z",
+    "databaseId": 49013465094,
+    "event": "schedule",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/49013465094",
+    "workflowName": "Update Freetz-NG Prerequisites",
+    "repository": "pfichtner/pfichtner-freetz"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-12T16:14:25Z",
+    "databaseId": 48996278126,
+    "event": "schedule",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/48996278126",
+    "workflowName": "Cleanup untagged GHCR images",
+    "repository": "pfichtner/pfichtner-freetz"
+  },
+  {
     "conclusion": "failure",
     "createdAt": "2026-12-12T01:22:17Z",
     "databaseId": 48912343894,
@@ -53,61 +163,6 @@
     "url": "https://github.com/pfichtner/java-refactoring-mcp/actions/runs/48912225879",
     "workflowName": "Dependabot Updates",
     "repository": "pfichtner/java-refactoring-mcp"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-12T00:00:35Z",
-    "databaseId": 48902458033,
-    "event": "pull_request",
-    "headBranch": "feat/hardware-components",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/virtualavr/actions/runs/48902458033",
-    "workflowName": "Docker Image CI",
-    "repository": "pfichtner/virtualavr"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-12T00:00:31Z",
-    "databaseId": 48902449247,
-    "event": "push",
-    "headBranch": "feat/hardware-components",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/virtualavr/actions/runs/48902449247",
-    "workflowName": "Docker Image CI",
-    "repository": "pfichtner/virtualavr"
-  },
-  {
-    "conclusion": "failure",
-    "createdAt": "2026-12-11T22:04:30Z",
-    "databaseId": 48885440411,
-    "event": "pull_request",
-    "headBranch": "feat/hardware-components",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/virtualavr/actions/runs/48885440411",
-    "workflowName": "Docker Image CI",
-    "repository": "pfichtner/virtualavr"
-  },
-  {
-    "conclusion": "failure",
-    "createdAt": "2026-12-11T22:04:28Z",
-    "databaseId": 48885432795,
-    "event": "push",
-    "headBranch": "feat/hardware-components",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/virtualavr/actions/runs/48885432795",
-    "workflowName": "Docker Image CI",
-    "repository": "pfichtner/virtualavr"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-11T21:19:50Z",
-    "databaseId": 48878059259,
-    "event": "schedule",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/virtualavr/actions/runs/48878059259",
-    "workflowName": "Renovate",
-    "repository": "pfichtner/virtualavr"
   },
   {
     "conclusion": "success",
@@ -493,93 +548,5 @@
     "url": "https://github.com/pfichtner/espressomachine/actions/runs/48474145061",
     "workflowName": "Dependabot Updates",
     "repository": "pfichtner/espressomachine"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-10T04:02:53Z",
-    "databaseId": 48468972289,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/jsipdialer/actions/runs/48468972289",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/jsipdialer"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-10T04:02:41Z",
-    "databaseId": 48468949481,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/mqtt-machine-state/actions/runs/48468949481",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/mqtt-machine-state"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-10T04:02:41Z",
-    "databaseId": 48468949495,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/mqtt-machine-state/actions/runs/48468949495",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/mqtt-machine-state"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-10T04:02:17Z",
-    "databaseId": 48468898803,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/48468898803",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/pfichtner-freetz"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-10T01:37:08Z",
-    "databaseId": 48449878850,
-    "event": "schedule",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/pfichtner-freetz-vagrantbox/actions/runs/48449878850",
-    "workflowName": "Update Vagrant Box",
-    "repository": "pfichtner/pfichtner-freetz-vagrantbox"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-09T17:26:39Z",
-    "databaseId": 48361692608,
-    "event": "schedule",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/48361692608",
-    "workflowName": "Update Freetz-NG Prerequisites",
-    "repository": "pfichtner/pfichtner-freetz"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-09T10:32:44Z",
-    "databaseId": 48282220540,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/ar7json/actions/runs/48282220540",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/ar7json"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-09T10:32:44Z",
-    "databaseId": 48282221527,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/ar7json/actions/runs/48282221527",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/ar7json"
   }
 ]
