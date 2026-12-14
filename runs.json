@@ -1,5 +1,71 @@
 [
   {
+    "conclusion": "failure",
+    "createdAt": "2026-12-14T03:26:03Z",
+    "databaseId": 49205301969,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/vaadoo/actions/runs/49205301969",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/vaadoo"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-14T03:26:03Z",
+    "databaseId": 49205302000,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/vaadoo/actions/runs/49205302000",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/vaadoo"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-13T19:28:08Z",
+    "databaseId": 49153379487,
+    "event": "pull_request",
+    "headBranch": "renovate/org.apache.maven.plugins-maven-surefire-plugin-3.x",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/virtualavr/actions/runs/49153379487",
+    "workflowName": "Docker Image CI",
+    "repository": "pfichtner/virtualavr"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-13T19:28:05Z",
+    "databaseId": 49153373623,
+    "event": "push",
+    "headBranch": "renovate/org.apache.maven.plugins-maven-surefire-plugin-3.x",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/virtualavr/actions/runs/49153373623",
+    "workflowName": "Docker Image CI",
+    "repository": "pfichtner/virtualavr"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-13T19:27:24Z",
+    "databaseId": 49153303968,
+    "event": "schedule",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/virtualavr/actions/runs/49153303968",
+    "workflowName": "Renovate",
+    "repository": "pfichtner/virtualavr"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-13T18:34:05Z",
+    "databaseId": 49147618659,
+    "event": "schedule",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/49147618659",
+    "workflowName": "Update Freetz-NG Prerequisites",
+    "repository": "pfichtner/pfichtner-freetz"
+  },
+  {
     "conclusion": "success",
     "createdAt": "2026-12-13T02:51:09Z",
     "databaseId": 49058484406,
@@ -52,39 +118,6 @@
     "status": "completed",
     "url": "https://github.com/pfichtner/virtualavr/actions/runs/49023691775",
     "workflowName": "Docker Image CI",
-    "repository": "pfichtner/virtualavr"
-  },
-  {
-    "conclusion": "failure",
-    "createdAt": "2026-12-12T20:16:28Z",
-    "databaseId": 49021220339,
-    "event": "pull_request",
-    "headBranch": "feat/hardware-components",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/virtualavr/actions/runs/49021220339",
-    "workflowName": "Docker Image CI",
-    "repository": "pfichtner/virtualavr"
-  },
-  {
-    "conclusion": "failure",
-    "createdAt": "2026-12-12T20:16:23Z",
-    "databaseId": 49021213382,
-    "event": "push",
-    "headBranch": "feat/hardware-components",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/virtualavr/actions/runs/49021213382",
-    "workflowName": "Docker Image CI",
-    "repository": "pfichtner/virtualavr"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-12T20:00:37Z",
-    "databaseId": 49019579660,
-    "event": "schedule",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/virtualavr/actions/runs/49019579660",
-    "workflowName": "Renovate",
     "repository": "pfichtner/virtualavr"
   },
   {
@@ -449,104 +482,5 @@
     "url": "https://github.com/pfichtner/testtypes/actions/runs/48710133550",
     "workflowName": "Dependabot Updates",
     "repository": "pfichtner/testtypes"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-11T03:24:43Z",
-    "databaseId": 48705581986,
-    "event": "pull_request",
-    "headBranch": "dependabot/maven/org.apache.maven-apache-maven-3.10.3",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/vaadoo/actions/runs/48705581986",
-    "workflowName": "Java CI with Maven",
-    "repository": "pfichtner/vaadoo"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-11T03:24:40Z",
-    "databaseId": 48705576009,
-    "event": "push",
-    "headBranch": "dependabot/maven/org.apache.maven-apache-maven-3.10.3",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/vaadoo/actions/runs/48705576009",
-    "workflowName": "Java CI with Maven",
-    "repository": "pfichtner/vaadoo"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-11T03:23:48Z",
-    "databaseId": 48705466432,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/vaadoo/actions/runs/48705466432",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/vaadoo"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-11T03:23:48Z",
-    "databaseId": 48705466509,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/vaadoo/actions/runs/48705466509",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/vaadoo"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-10T18:59:29Z",
-    "databaseId": 48622763972,
-    "event": "schedule",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/48622763972",
-    "workflowName": "Update Freetz-NG Prerequisites",
-    "repository": "pfichtner/pfichtner-freetz"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-10T04:43:51Z",
-    "databaseId": 48474145576,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/pfichtner-freetz-vagrantbox/actions/runs/48474145576",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/pfichtner-freetz-vagrantbox"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-10T04:43:51Z",
-    "databaseId": 48474145768,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/pacto/actions/runs/48474145768",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/pacto"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-10T04:43:50Z",
-    "databaseId": 48474145439,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/pacto/actions/runs/48474145439",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/pacto"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-10T04:43:50Z",
-    "databaseId": 48474145061,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/espressomachine/actions/runs/48474145061",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/espressomachine"
   }
 ]
