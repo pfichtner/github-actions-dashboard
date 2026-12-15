@@ -7,21 +7,6 @@
       "name": "Peter Fichtner"
     },
     "baseRefName": "main",
-    "createdAt": "2026-12-13T19:28:05Z",
-    "headRefName": "renovate/org.apache.maven.plugins-maven-surefire-plugin-3.x",
-    "number": 478,
-    "title": "Update dependency org.apache.maven.plugins:maven-surefire-plugin to v3.7.0",
-    "url": "https://github.com/pfichtner/virtualavr/pull/478",
-    "repository": "pfichtner/virtualavr"
-  },
-  {
-    "author": {
-      "id": "MDQ6VXNlcjE5NTg0ODU=",
-      "is_bot": false,
-      "login": "pfichtner",
-      "name": "Peter Fichtner"
-    },
-    "baseRefName": "main",
     "createdAt": "2026-12-13T18:34:17Z",
     "headRefName": "create-pull-request/patch-47dad153950023a25e5aa9a065819b55dbca15c4246b6bd1100c241843131fe3",
     "number": 142,
