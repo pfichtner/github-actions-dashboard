@@ -1,6 +1,83 @@
 [
   {
     "conclusion": "success",
+    "createdAt": "2026-12-16T20:22:11Z",
+    "databaseId": 49895998945,
+    "event": "schedule",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/pfichtner-freetz-vagrantbox/actions/runs/49895998945",
+    "workflowName": "Update Vagrant Box",
+    "repository": "pfichtner/pfichtner-freetz-vagrantbox"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-16T15:36:11Z",
+    "databaseId": 49834819894,
+    "event": "schedule",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/virtualavr/actions/runs/49834819894",
+    "workflowName": "Renovate",
+    "repository": "pfichtner/virtualavr"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-16T14:56:48Z",
+    "databaseId": 49826029117,
+    "event": "schedule",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/49826029117",
+    "workflowName": "Update Freetz-NG Prerequisites",
+    "repository": "pfichtner/pfichtner-freetz"
+  },
+  {
+    "conclusion": "failure",
+    "createdAt": "2026-12-16T10:33:33Z",
+    "databaseId": 49776157335,
+    "event": "pull_request",
+    "headBranch": "dependabot/cargo/serde-1.0.230",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/ar7json/actions/runs/49776157335",
+    "workflowName": "Build",
+    "repository": "pfichtner/ar7json"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-16T10:33:29Z",
+    "databaseId": 49776144626,
+    "event": "pull_request",
+    "headBranch": "dependabot/cargo/serde_json-1.0.157",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/ar7json/actions/runs/49776144626",
+    "workflowName": "Build",
+    "repository": "pfichtner/ar7json"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-16T10:32:45Z",
+    "databaseId": 49776006489,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/ar7json/actions/runs/49776006489",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/ar7json"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-16T10:32:45Z",
+    "databaseId": 49776006556,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/ar7json/actions/runs/49776006556",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/ar7json"
+  },
+  {
+    "conclusion": "success",
     "createdAt": "2026-12-16T04:44:00Z",
     "databaseId": 49720592169,
     "event": "dynamic",
@@ -397,17 +474,6 @@
   },
   {
     "conclusion": "success",
-    "createdAt": "2026-12-15T04:02:05Z",
-    "databaseId": 49459764244,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/virtualavr/actions/runs/49459764244",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/virtualavr"
-  },
-  {
-    "conclusion": "success",
     "createdAt": "2026-12-15T04:01:44Z",
     "databaseId": 49459715266,
     "event": "dynamic",
@@ -625,16 +691,5 @@
     "url": "https://github.com/pfichtner/pfichtner-freetz-vagrantbox/actions/runs/49214563883",
     "workflowName": "Dependabot Updates",
     "repository": "pfichtner/pfichtner-freetz-vagrantbox"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-14T04:02:39Z",
-    "databaseId": 49209481953,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/49209481953",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/pfichtner-freetz"
   }
 ]
