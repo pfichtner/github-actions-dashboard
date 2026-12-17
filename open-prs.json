@@ -5,25 +5,12 @@
       "login": "app/dependabot"
     },
     "baseRefName": "main",
-    "createdAt": "2026-12-16T10:33:28Z",
-    "headRefName": "dependabot/cargo/serde-1.0.230",
-    "number": 19,
-    "title": "chore(deps): bump serde from 1.0.229 to 1.0.230",
-    "url": "https://github.com/pfichtner/ar7json/pull/19",
-    "repository": "pfichtner/ar7json"
-  },
-  {
-    "author": {
-      "is_bot": true,
-      "login": "app/dependabot"
-    },
-    "baseRefName": "main",
-    "createdAt": "2026-12-16T10:33:23Z",
-    "headRefName": "dependabot/cargo/serde_json-1.0.157",
-    "number": 18,
-    "title": "chore(deps): bump serde_json from 1.0.154 to 1.0.157",
-    "url": "https://github.com/pfichtner/ar7json/pull/18",
-    "repository": "pfichtner/ar7json"
+    "createdAt": "2026-12-17T04:02:55Z",
+    "headRefName": "dependabot/github_actions/renovatebot/github-action-48.0.3",
+    "number": 480,
+    "title": "Bump renovatebot/github-action from 48.0.2 to 48.0.3",
+    "url": "https://github.com/pfichtner/virtualavr/pull/480",
+    "repository": "pfichtner/virtualavr"
   },
   {
     "author": {
