@@ -1,6 +1,61 @@
 [
   {
     "conclusion": "success",
+    "createdAt": "2026-12-17T15:25:19Z",
+    "databaseId": 50088035998,
+    "event": "push",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/scrim/actions/runs/50088035998",
+    "workflowName": "CI",
+    "repository": "pfichtner/scrim"
+  },
+  {
+    "conclusion": "failure",
+    "createdAt": "2026-12-17T15:02:48Z",
+    "databaseId": 50083148335,
+    "event": "push",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/scrim/actions/runs/50083148335",
+    "workflowName": "CI",
+    "repository": "pfichtner/scrim"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-17T11:12:53Z",
+    "databaseId": 50039584091,
+    "event": "schedule",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/virtualavr/actions/runs/50039584091",
+    "workflowName": "Renovate",
+    "repository": "pfichtner/virtualavr"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-17T10:38:44Z",
+    "databaseId": 50033515729,
+    "event": "schedule",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/50033515729",
+    "workflowName": "Update Freetz-NG Prerequisites",
+    "repository": "pfichtner/pfichtner-freetz"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-17T09:16:25Z",
+    "databaseId": 50018670746,
+    "event": "push",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/virtualavr/actions/runs/50018670746",
+    "workflowName": "Docker Image CI",
+    "repository": "pfichtner/virtualavr"
+  },
+  {
+    "conclusion": "success",
     "createdAt": "2026-12-17T04:43:43Z",
     "databaseId": 49977960583,
     "event": "dynamic",
@@ -152,28 +207,6 @@
     "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/49972413689",
     "workflowName": "Dependabot Updates",
     "repository": "pfichtner/pfichtner-freetz"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-17T04:02:06Z",
-    "databaseId": 49972396661,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/virtualavr/actions/runs/49972396661",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/virtualavr"
-  },
-  {
-    "conclusion": "failure",
-    "createdAt": "2026-12-17T04:02:06Z",
-    "databaseId": 49972396676,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/virtualavr/actions/runs/49972396676",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/virtualavr"
   },
   {
     "conclusion": "success",
@@ -584,17 +617,6 @@
   },
   {
     "conclusion": "success",
-    "createdAt": "2026-12-15T04:02:14Z",
-    "databaseId": 49459785108,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/49459785108",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/pfichtner-freetz"
-  },
-  {
-    "conclusion": "success",
     "createdAt": "2026-12-14T23:28:26Z",
     "databaseId": 49419665717,
     "event": "push",
@@ -636,71 +658,5 @@
     "url": "https://github.com/pfichtner/scrim/actions/runs/49369923599",
     "workflowName": "CI",
     "repository": "pfichtner/scrim"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-14T19:12:25Z",
-    "databaseId": 49369635532,
-    "event": "pull_request",
-    "headBranch": "ci/goreleaser-snapshot-artifacts",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/scrim/actions/runs/49369635532",
-    "workflowName": "CI",
-    "repository": "pfichtner/scrim"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-14T19:12:21Z",
-    "databaseId": 49369619329,
-    "event": "push",
-    "headBranch": "ci/goreleaser-snapshot-artifacts",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/scrim/actions/runs/49369619329",
-    "workflowName": "CI",
-    "repository": "pfichtner/scrim"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-14T14:06:41Z",
-    "databaseId": 49304764954,
-    "event": "push",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/virtual-nspanel/actions/runs/49304764954",
-    "workflowName": "CI",
-    "repository": "pfichtner/virtual-nspanel"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-14T13:45:00Z",
-    "databaseId": 49300491977,
-    "event": "push",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/virtual-nspanel/actions/runs/49300491977",
-    "workflowName": "CI",
-    "repository": "pfichtner/virtual-nspanel"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-14T12:59:21Z",
-    "databaseId": 49291803861,
-    "event": "push",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/virtual-nspanel/actions/runs/49291803861",
-    "workflowName": "CI",
-    "repository": "pfichtner/virtual-nspanel"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-14T12:23:41Z",
-    "databaseId": 49285417690,
-    "event": "push",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/virtual-nspanel/actions/runs/49285417690",
-    "workflowName": "CI",
-    "repository": "pfichtner/virtual-nspanel"
   }
 ]

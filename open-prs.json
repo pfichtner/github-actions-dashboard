@@ -5,34 +5,6 @@
       "login": "app/dependabot"
     },
     "baseRefName": "main",
-    "createdAt": "2026-12-17T04:02:55Z",
-    "headRefName": "dependabot/github_actions/renovatebot/github-action-48.0.3",
-    "number": 480,
-    "title": "Bump renovatebot/github-action from 48.0.2 to 48.0.3",
-    "url": "https://github.com/pfichtner/virtualavr/pull/480",
-    "repository": "pfichtner/virtualavr"
-  },
-  {
-    "author": {
-      "id": "MDQ6VXNlcjE5NTg0ODU=",
-      "is_bot": false,
-      "login": "pfichtner",
-      "name": "Peter Fichtner"
-    },
-    "baseRefName": "main",
-    "createdAt": "2026-12-13T18:34:17Z",
-    "headRefName": "create-pull-request/patch-47dad153950023a25e5aa9a065819b55dbca15c4246b6bd1100c241843131fe3",
-    "number": 142,
-    "title": "https://github.com/Freetz-NG/freetz-ng/blob/master/docs/prerequisites/README.md was updated",
-    "url": "https://github.com/pfichtner/pfichtner-freetz/pull/142",
-    "repository": "pfichtner/pfichtner-freetz"
-  },
-  {
-    "author": {
-      "is_bot": true,
-      "login": "app/dependabot"
-    },
-    "baseRefName": "main",
     "createdAt": "2026-12-12T01:22:16Z",
     "headRefName": "dependabot/maven/org.eclipse.jdt-org.eclipse.jdt.core-3.48.0",
     "number": 26,
