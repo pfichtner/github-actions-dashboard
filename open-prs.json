@@ -5,6 +5,149 @@
       "login": "app/dependabot"
     },
     "baseRefName": "main",
+    "createdAt": "2026-12-18T04:44:37Z",
+    "headRefName": "dependabot/maven/org.pitest-pitest-maven-1.31.0",
+    "number": 175,
+    "title": "Bump org.pitest:pitest-maven from 1.30.2 to 1.31.0",
+    "url": "https://github.com/pfichtner/pacto/pull/175",
+    "repository": "pfichtner/pacto"
+  },
+  {
+    "author": {
+      "is_bot": true,
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "createdAt": "2026-12-18T04:03:36Z",
+    "headRefName": "dependabot/github_actions/github/codeql-action/autobuild-4.39.7",
+    "number": 325,
+    "title": "Bump github/codeql-action/autobuild from 4.39.6 to 4.39.7",
+    "url": "https://github.com/pfichtner/mqtt-machine-state/pull/325",
+    "repository": "pfichtner/mqtt-machine-state"
+  },
+  {
+    "author": {
+      "is_bot": true,
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "createdAt": "2026-12-18T04:03:29Z",
+    "headRefName": "dependabot/github_actions/github/codeql-action/analyze-4.39.7",
+    "number": 324,
+    "title": "Bump github/codeql-action/analyze from 4.39.6 to 4.39.7",
+    "url": "https://github.com/pfichtner/mqtt-machine-state/pull/324",
+    "repository": "pfichtner/mqtt-machine-state"
+  },
+  {
+    "author": {
+      "is_bot": true,
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "createdAt": "2026-12-18T04:03:24Z",
+    "headRefName": "dependabot/github_actions/github/codeql-action/init-4.39.7",
+    "number": 323,
+    "title": "Bump github/codeql-action/init from 4.39.6 to 4.39.7",
+    "url": "https://github.com/pfichtner/mqtt-machine-state/pull/323",
+    "repository": "pfichtner/mqtt-machine-state"
+  },
+  {
+    "author": {
+      "is_bot": true,
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "createdAt": "2026-12-18T04:03:02Z",
+    "headRefName": "dependabot/github_actions/peter-evans/create-pull-request-8.1.4",
+    "number": 143,
+    "title": "build(deps): bump peter-evans/create-pull-request from 8.1.3 to 8.1.4",
+    "url": "https://github.com/pfichtner/pfichtner-freetz/pull/143",
+    "repository": "pfichtner/pfichtner-freetz"
+  },
+  {
+    "author": {
+      "is_bot": true,
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "createdAt": "2026-12-18T04:02:51Z",
+    "headRefName": "dependabot/github_actions/github/codeql-action/init-4.39.7",
+    "number": 651,
+    "title": "build(deps): bump github/codeql-action/init from 4.39.6 to 4.39.7",
+    "url": "https://github.com/pfichtner/log4shell-hunter/pull/651",
+    "repository": "pfichtner/log4shell-hunter"
+  },
+  {
+    "author": {
+      "is_bot": true,
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "createdAt": "2026-12-18T04:02:45Z",
+    "headRefName": "dependabot/github_actions/github/codeql-action/upload-sarif-4.39.7",
+    "number": 650,
+    "title": "build(deps): bump github/codeql-action/upload-sarif from 4.39.6 to 4.39.7",
+    "url": "https://github.com/pfichtner/log4shell-hunter/pull/650",
+    "repository": "pfichtner/log4shell-hunter"
+  },
+  {
+    "author": {
+      "is_bot": true,
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "createdAt": "2026-12-18T04:02:38Z",
+    "headRefName": "dependabot/github_actions/github/codeql-action/autobuild-4.39.7",
+    "number": 649,
+    "title": "build(deps): bump github/codeql-action/autobuild from 4.39.6 to 4.39.7",
+    "url": "https://github.com/pfichtner/log4shell-hunter/pull/649",
+    "repository": "pfichtner/log4shell-hunter"
+  },
+  {
+    "author": {
+      "is_bot": true,
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "createdAt": "2026-12-18T04:02:36Z",
+    "headRefName": "dependabot/github_actions/github/codeql-action/analyze-4.39.7",
+    "number": 648,
+    "title": "build(deps): bump github/codeql-action/analyze from 4.39.6 to 4.39.7",
+    "url": "https://github.com/pfichtner/log4shell-hunter/pull/648",
+    "repository": "pfichtner/log4shell-hunter"
+  },
+  {
+    "author": {
+      "is_bot": true,
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "createdAt": "2026-12-18T04:02:26Z",
+    "headRefName": "dependabot/maven/org.pitest-pitest-maven-1.31.0",
+    "number": 608,
+    "title": "Bump org.pitest:pitest-maven from 1.30.2 to 1.31.0",
+    "url": "https://github.com/pfichtner/testtypes/pull/608",
+    "repository": "pfichtner/testtypes"
+  },
+  {
+    "author": {
+      "is_bot": true,
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "createdAt": "2026-12-18T04:02:25Z",
+    "headRefName": "dependabot/github_actions/github/codeql-action/upload-sarif-4.39.7",
+    "number": 607,
+    "title": "Bump github/codeql-action/upload-sarif from 4.39.6 to 4.39.7",
+    "url": "https://github.com/pfichtner/testtypes/pull/607",
+    "repository": "pfichtner/testtypes"
+  },
+  {
+    "author": {
+      "is_bot": true,
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
     "createdAt": "2026-12-12T01:22:16Z",
     "headRefName": "dependabot/maven/org.eclipse.jdt-org.eclipse.jdt.core-3.48.0",
     "number": 26,
