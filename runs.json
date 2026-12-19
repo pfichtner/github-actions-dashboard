@@ -1,5 +1,38 @@
 [
   {
+    "conclusion": "success",
+    "createdAt": "2026-12-19T10:15:50Z",
+    "databaseId": 50475170959,
+    "event": "schedule",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/virtualavr/actions/runs/50475170959",
+    "workflowName": "Renovate",
+    "repository": "pfichtner/virtualavr"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-19T09:42:05Z",
+    "databaseId": 50472087653,
+    "event": "schedule",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/50472087653",
+    "workflowName": "Update Freetz-NG Prerequisites",
+    "repository": "pfichtner/pfichtner-freetz"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-19T07:41:38Z",
+    "databaseId": 50461119785,
+    "event": "schedule",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/50461119785",
+    "workflowName": "Cleanup untagged GHCR images",
+    "repository": "pfichtner/pfichtner-freetz"
+  },
+  {
     "conclusion": "failure",
     "createdAt": "2026-12-19T01:22:10Z",
     "databaseId": 50424733331,
@@ -85,17 +118,6 @@
     "status": "completed",
     "url": "https://github.com/pfichtner/virtualavr/actions/runs/50279101401",
     "workflowName": "Docker Image CI",
-    "repository": "pfichtner/virtualavr"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-18T10:45:24Z",
-    "databaseId": 50278982079,
-    "event": "schedule",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/virtualavr/actions/runs/50278982079",
-    "workflowName": "Renovate",
     "repository": "pfichtner/virtualavr"
   },
   {
@@ -551,17 +573,6 @@
   },
   {
     "conclusion": "success",
-    "createdAt": "2026-12-17T04:02:13Z",
-    "databaseId": 49972413689,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/49972413689",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/pfichtner-freetz"
-  },
-  {
-    "conclusion": "success",
     "createdAt": "2026-12-17T03:24:04Z",
     "databaseId": 49967314822,
     "event": "dynamic",
@@ -636,27 +647,5 @@
     "url": "https://github.com/pfichtner/pfichtner-freetz-vagrantbox/actions/runs/49895998945",
     "workflowName": "Update Vagrant Box",
     "repository": "pfichtner/pfichtner-freetz-vagrantbox"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-16T14:56:48Z",
-    "databaseId": 49826029117,
-    "event": "schedule",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/49826029117",
-    "workflowName": "Update Freetz-NG Prerequisites",
-    "repository": "pfichtner/pfichtner-freetz"
-  },
-  {
-    "conclusion": "failure",
-    "createdAt": "2026-12-16T10:33:33Z",
-    "databaseId": 49776157335,
-    "event": "pull_request",
-    "headBranch": "dependabot/cargo/serde-1.0.230",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/ar7json/actions/runs/49776157335",
-    "workflowName": "Build",
-    "repository": "pfichtner/ar7json"
   }
 ]
