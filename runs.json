@@ -1,5 +1,49 @@
 [
   {
+    "conclusion": "failure",
+    "createdAt": "2026-12-19T01:22:10Z",
+    "databaseId": 50424733331,
+    "event": "push",
+    "headBranch": "dependabot/maven/io.modelcontextprotocol.sdk-mcp-2.2.1",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/java-refactoring-mcp/actions/runs/50424733331",
+    "workflowName": "ci",
+    "repository": "pfichtner/java-refactoring-mcp"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-19T01:22:05Z",
+    "databaseId": 50424723387,
+    "event": "push",
+    "headBranch": "dependabot/maven/org.apache.maven.plugins-maven-surefire-plugin-3.7.0",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/java-refactoring-mcp/actions/runs/50424723387",
+    "workflowName": "ci",
+    "repository": "pfichtner/java-refactoring-mcp"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-19T01:21:15Z",
+    "databaseId": 50424629580,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/java-refactoring-mcp/actions/runs/50424629580",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/java-refactoring-mcp"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-19T01:21:14Z",
+    "databaseId": 50424629154,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/java-refactoring-mcp/actions/runs/50424629154",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/java-refactoring-mcp"
+  },
+  {
     "conclusion": "success",
     "createdAt": "2026-12-18T10:46:18Z",
     "databaseId": 50279126087,
@@ -614,38 +658,5 @@
     "url": "https://github.com/pfichtner/ar7json/actions/runs/49776157335",
     "workflowName": "Build",
     "repository": "pfichtner/ar7json"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-16T04:44:00Z",
-    "databaseId": 49720592169,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/pfichtner-freetz-vagrantbox/actions/runs/49720592169",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/pfichtner-freetz-vagrantbox"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-16T04:02:49Z",
-    "databaseId": 49714982967,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/jsipdialer/actions/runs/49714982967",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/jsipdialer"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-16T03:23:49Z",
-    "databaseId": 49709633013,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/vaadoo/actions/runs/49709633013",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/vaadoo"
   }
 ]
