@@ -5,71 +5,6 @@
       "login": "app/dependabot"
     },
     "baseRefName": "main",
-    "createdAt": "2026-12-22T04:44:39Z",
-    "headRefName": "dependabot/maven/examples/org.awaitility-awaitility-4.4.1",
-    "number": 32,
-    "title": "Bump org.awaitility:awaitility from 4.4.0 to 4.4.1 in /examples",
-    "url": "https://github.com/pfichtner/espressomachine/pull/32",
-    "repository": "pfichtner/espressomachine"
-  },
-  {
-    "author": {
-      "is_bot": true,
-      "login": "app/dependabot"
-    },
-    "baseRefName": "main",
-    "createdAt": "2026-12-22T04:03:31Z",
-    "headRefName": "dependabot/maven/org.awaitility-awaitility-4.4.1",
-    "number": 195,
-    "title": "Bump org.awaitility:awaitility from 4.4.0 to 4.4.1",
-    "url": "https://github.com/pfichtner/jsipdialer/pull/195",
-    "repository": "pfichtner/jsipdialer"
-  },
-  {
-    "author": {
-      "is_bot": true,
-      "login": "app/dependabot"
-    },
-    "baseRefName": "main",
-    "createdAt": "2026-12-22T04:03:25Z",
-    "headRefName": "dependabot/github_actions/step-security/harden-runner-2.24.1",
-    "number": 326,
-    "title": "Bump step-security/harden-runner from 2.24.0 to 2.24.1",
-    "url": "https://github.com/pfichtner/mqtt-machine-state/pull/326",
-    "repository": "pfichtner/mqtt-machine-state"
-  },
-  {
-    "author": {
-      "is_bot": true,
-      "login": "app/dependabot"
-    },
-    "baseRefName": "main",
-    "createdAt": "2026-12-22T04:02:51Z",
-    "headRefName": "dependabot/maven/demo/java/sketchtest/org.awaitility-awaitility-4.4.1",
-    "number": 484,
-    "title": "Bump org.awaitility:awaitility from 4.4.0 to 4.4.1 in /demo/java/sketchtest",
-    "url": "https://github.com/pfichtner/virtualavr/pull/484",
-    "repository": "pfichtner/virtualavr"
-  },
-  {
-    "author": {
-      "is_bot": true,
-      "login": "app/dependabot"
-    },
-    "baseRefName": "main",
-    "createdAt": "2026-12-22T04:02:45Z",
-    "headRefName": "dependabot/github_actions/step-security/harden-runner-2.24.1",
-    "number": 652,
-    "title": "build(deps): bump step-security/harden-runner from 2.24.0 to 2.24.1",
-    "url": "https://github.com/pfichtner/log4shell-hunter/pull/652",
-    "repository": "pfichtner/log4shell-hunter"
-  },
-  {
-    "author": {
-      "is_bot": true,
-      "login": "app/dependabot"
-    },
-    "baseRefName": "main",
     "createdAt": "2026-12-19T01:22:08Z",
     "headRefName": "dependabot/maven/io.modelcontextprotocol.sdk-mcp-2.2.1",
     "number": 28,
@@ -89,21 +24,6 @@
     "title": "chore(deps): bump org.apache.maven.plugins:maven-surefire-plugin from 3.6.1 to 3.7.0",
     "url": "https://github.com/pfichtner/java-refactoring-mcp/pull/27",
     "repository": "pfichtner/java-refactoring-mcp"
-  },
-  {
-    "author": {
-      "id": "MDQ6VXNlcjE5NTg0ODU=",
-      "is_bot": false,
-      "login": "pfichtner",
-      "name": "Peter Fichtner"
-    },
-    "baseRefName": "main",
-    "createdAt": "2026-12-18T10:46:15Z",
-    "headRefName": "renovate/org.awaitility-awaitility-4.x",
-    "number": 482,
-    "title": "Update dependency org.awaitility:awaitility to v4.4.1",
-    "url": "https://github.com/pfichtner/virtualavr/pull/482",
-    "repository": "pfichtner/virtualavr"
   },
   {
     "author": {
