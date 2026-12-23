@@ -5,32 +5,6 @@
       "login": "app/dependabot"
     },
     "baseRefName": "main",
-    "createdAt": "2026-12-23T04:44:51Z",
-    "headRefName": "dependabot/maven/org.apache.maven.plugins-maven-source-plugin-3.5.0",
-    "number": 176,
-    "title": "Bump org.apache.maven.plugins:maven-source-plugin from 3.4.0 to 3.5.0",
-    "url": "https://github.com/pfichtner/pacto/pull/176",
-    "repository": "pfichtner/pacto"
-  },
-  {
-    "author": {
-      "is_bot": true,
-      "login": "app/dependabot"
-    },
-    "baseRefName": "main",
-    "createdAt": "2026-12-23T03:24:46Z",
-    "headRefName": "dependabot/maven/org.apache.maven.plugins-maven-source-plugin-3.5.0",
-    "number": 163,
-    "title": "Bump org.apache.maven.plugins:maven-source-plugin from 3.4.0 to 3.5.0",
-    "url": "https://github.com/pfichtner/vaadoo/pull/163",
-    "repository": "pfichtner/vaadoo"
-  },
-  {
-    "author": {
-      "is_bot": true,
-      "login": "app/dependabot"
-    },
-    "baseRefName": "main",
     "createdAt": "2026-12-19T01:22:08Z",
     "headRefName": "dependabot/maven/io.modelcontextprotocol.sdk-mcp-2.2.1",
     "number": 28,
