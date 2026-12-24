@@ -5,6 +5,19 @@
       "login": "app/dependabot"
     },
     "baseRefName": "main",
+    "createdAt": "2026-12-24T04:02:49Z",
+    "headRefName": "dependabot/github_actions/renovatebot/github-action-48.0.4",
+    "number": 485,
+    "title": "Bump renovatebot/github-action from 48.0.3 to 48.0.4",
+    "url": "https://github.com/pfichtner/virtualavr/pull/485",
+    "repository": "pfichtner/virtualavr"
+  },
+  {
+    "author": {
+      "is_bot": true,
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
     "createdAt": "2026-12-19T01:22:08Z",
     "headRefName": "dependabot/maven/io.modelcontextprotocol.sdk-mcp-2.2.1",
     "number": 28,
