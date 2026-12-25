@@ -1,6 +1,84 @@
 [
   {
     "author": {
+      "is_bot": true,
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "createdAt": "2026-12-25T04:44:26Z",
+    "headRefName": "dependabot/maven/org.pitest-pitest-maven-1.31.1",
+    "number": 177,
+    "title": "Bump org.pitest:pitest-maven from 1.31.0 to 1.31.1",
+    "url": "https://github.com/pfichtner/pacto/pull/177",
+    "repository": "pfichtner/pacto"
+  },
+  {
+    "author": {
+      "is_bot": true,
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "createdAt": "2026-12-25T04:03:54Z",
+    "headRefName": "dependabot/maven/org.apache.maven.wrapper-maven-wrapper-3.4.0",
+    "number": 196,
+    "title": "Bump org.apache.maven.wrapper:maven-wrapper from 3.3.4 to 3.4.0",
+    "url": "https://github.com/pfichtner/jsipdialer/pull/196",
+    "repository": "pfichtner/jsipdialer"
+  },
+  {
+    "author": {
+      "is_bot": true,
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "createdAt": "2026-12-25T04:02:41Z",
+    "headRefName": "dependabot/maven/org.apache.maven.wrapper-maven-wrapper-3.4.0",
+    "number": 653,
+    "title": "build(deps): bump org.apache.maven.wrapper:maven-wrapper from 3.3.4 to 3.4.0",
+    "url": "https://github.com/pfichtner/log4shell-hunter/pull/653",
+    "repository": "pfichtner/log4shell-hunter"
+  },
+  {
+    "author": {
+      "is_bot": true,
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "createdAt": "2026-12-25T04:02:30Z",
+    "headRefName": "dependabot/maven/org.pitest-pitest-maven-1.31.1",
+    "number": 610,
+    "title": "Bump org.pitest:pitest-maven from 1.31.0 to 1.31.1",
+    "url": "https://github.com/pfichtner/testtypes/pull/610",
+    "repository": "pfichtner/testtypes"
+  },
+  {
+    "author": {
+      "is_bot": true,
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "createdAt": "2026-12-25T04:02:23Z",
+    "headRefName": "dependabot/maven/org.apache.maven.wrapper-maven-wrapper-3.4.0",
+    "number": 609,
+    "title": "Bump org.apache.maven.wrapper:maven-wrapper from 3.3.4 to 3.4.0",
+    "url": "https://github.com/pfichtner/testtypes/pull/609",
+    "repository": "pfichtner/testtypes"
+  },
+  {
+    "author": {
+      "is_bot": true,
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "createdAt": "2026-12-25T03:24:33Z",
+    "headRefName": "dependabot/maven/org.apache.maven.wrapper-maven-wrapper-3.4.0",
+    "number": 164,
+    "title": "Bump org.apache.maven.wrapper:maven-wrapper from 3.3.4 to 3.4.0",
+    "url": "https://github.com/pfichtner/vaadoo/pull/164",
+    "repository": "pfichtner/vaadoo"
+  },
+  {
+    "author": {
       "id": "MDQ6VXNlcjE5NTg0ODU=",
       "is_bot": false,
       "login": "pfichtner",
