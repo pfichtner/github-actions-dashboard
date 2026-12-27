@@ -1,6 +1,28 @@
 [
   {
     "conclusion": "success",
+    "createdAt": "2026-12-27T11:24:10Z",
+    "databaseId": 52101211027,
+    "event": "schedule",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/virtualavr/actions/runs/52101211027",
+    "workflowName": "Renovate",
+    "repository": "pfichtner/virtualavr"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-27T10:45:45Z",
+    "databaseId": 52096913723,
+    "event": "schedule",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/52096913723",
+    "workflowName": "Update Freetz-NG Prerequisites",
+    "repository": "pfichtner/pfichtner-freetz"
+  },
+  {
+    "conclusion": "success",
     "createdAt": "2026-12-27T02:51:10Z",
     "databaseId": 52046834778,
     "event": "dynamic",
@@ -396,17 +418,6 @@
     "repository": "pfichtner/pfichtner-freetz"
   },
   {
-    "conclusion": "success",
-    "createdAt": "2026-12-25T04:01:59Z",
-    "databaseId": 51721269914,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/virtualavr/actions/runs/51721269914",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/virtualavr"
-  },
-  {
     "conclusion": "failure",
     "createdAt": "2026-12-25T04:01:59Z",
     "databaseId": 51721270025,
@@ -471,16 +482,5 @@
     "url": "https://github.com/pfichtner/vaadoo/actions/runs/51716555678",
     "workflowName": "Dependabot Updates",
     "repository": "pfichtner/vaadoo"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-24T10:59:49Z",
-    "databaseId": 51570768337,
-    "event": "schedule",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/51570768337",
-    "workflowName": "Update Freetz-NG Prerequisites",
-    "repository": "pfichtner/pfichtner-freetz"
   }
 ]
