@@ -1,6 +1,226 @@
 [
   {
     "conclusion": "success",
+    "createdAt": "2026-12-30T04:43:54Z",
+    "databaseId": 52681178512,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/pfichtner-freetz-vagrantbox/actions/runs/52681178512",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/pfichtner-freetz-vagrantbox"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-30T04:43:54Z",
+    "databaseId": 52681178393,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/espressomachine/actions/runs/52681178393",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/espressomachine"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-30T04:43:54Z",
+    "databaseId": 52681178444,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/espressomachine/actions/runs/52681178444",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/espressomachine"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-30T04:43:54Z",
+    "databaseId": 52681178506,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/espressomachine/actions/runs/52681178506",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/espressomachine"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-30T04:43:54Z",
+    "databaseId": 52681178520,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/espressomachine/actions/runs/52681178520",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/espressomachine"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-30T04:43:54Z",
+    "databaseId": 52681178519,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/pacto/actions/runs/52681178519",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/pacto"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-30T04:43:54Z",
+    "databaseId": 52681178687,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/pacto/actions/runs/52681178687",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/pacto"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-30T04:02:41Z",
+    "databaseId": 52675742271,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/jsipdialer/actions/runs/52675742271",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/jsipdialer"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-30T04:02:41Z",
+    "databaseId": 52675742285,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/jsipdialer/actions/runs/52675742285",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/jsipdialer"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-30T04:02:31Z",
+    "databaseId": 52675718453,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/mqtt-machine-state/actions/runs/52675718453",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/mqtt-machine-state"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-30T04:02:30Z",
+    "databaseId": 52675718207,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/mqtt-machine-state/actions/runs/52675718207",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/mqtt-machine-state"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-30T04:02:07Z",
+    "databaseId": 52675668163,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/52675668163",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/pfichtner-freetz"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-30T04:01:59Z",
+    "databaseId": 52675649305,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/virtualavr/actions/runs/52675649305",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/virtualavr"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-30T04:01:59Z",
+    "databaseId": 52675649490,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/virtualavr/actions/runs/52675649490",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/virtualavr"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-30T04:01:41Z",
+    "databaseId": 52675609606,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/log4shell-hunter/actions/runs/52675609606",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/log4shell-hunter"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-30T04:01:41Z",
+    "databaseId": 52675609633,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/log4shell-hunter/actions/runs/52675609633",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/log4shell-hunter"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-30T04:01:31Z",
+    "databaseId": 52675587411,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/testtypes/actions/runs/52675587411",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/testtypes"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-30T04:01:31Z",
+    "databaseId": 52675587455,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/testtypes/actions/runs/52675587455",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/testtypes"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-30T03:24:02Z",
+    "databaseId": 52670607577,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/vaadoo/actions/runs/52670607577",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/vaadoo"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-30T03:24:02Z",
+    "databaseId": 52670607842,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/vaadoo/actions/runs/52670607842",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/vaadoo"
+  },
+  {
+    "conclusion": "success",
     "createdAt": "2026-12-29T15:50:30Z",
     "databaseId": 52556739951,
     "event": "schedule",
@@ -79,39 +299,6 @@
   {
     "conclusion": "success",
     "createdAt": "2026-12-29T04:43:53Z",
-    "databaseId": 52450925086,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/espressomachine/actions/runs/52450925086",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/espressomachine"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-29T04:43:53Z",
-    "databaseId": 52450925101,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/espressomachine/actions/runs/52450925101",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/espressomachine"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-29T04:43:53Z",
-    "databaseId": 52450925162,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/espressomachine/actions/runs/52450925162",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/espressomachine"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-29T04:43:53Z",
     "databaseId": 52450925208,
     "event": "dynamic",
     "headBranch": "main",
@@ -162,28 +349,6 @@
     "status": "completed",
     "url": "https://github.com/pfichtner/jsipdialer/actions/runs/52445826251",
     "workflowName": "GraalVM Native Image builds",
-    "repository": "pfichtner/jsipdialer"
-  },
-  {
-    "conclusion": "failure",
-    "createdAt": "2026-12-29T04:03:54Z",
-    "databaseId": 52445790193,
-    "event": "push",
-    "headBranch": "dependabot/maven/org.mjsip-mjsip-server-2.0.6",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/jsipdialer/actions/runs/52445790193",
-    "workflowName": "GraalVM Native Image builds",
-    "repository": "pfichtner/jsipdialer"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-29T04:02:42Z",
-    "databaseId": 52445635472,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/jsipdialer/actions/runs/52445635472",
-    "workflowName": "Dependabot Updates",
     "repository": "pfichtner/jsipdialer"
   },
   {
@@ -266,17 +431,6 @@
   {
     "conclusion": "success",
     "createdAt": "2026-12-29T04:01:33Z",
-    "databaseId": 52445488236,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/testtypes/actions/runs/52445488236",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/testtypes"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-29T04:01:33Z",
     "databaseId": 52445488269,
     "event": "dynamic",
     "headBranch": "main",
@@ -309,17 +463,6 @@
   },
   {
     "conclusion": "success",
-    "createdAt": "2026-12-28T13:38:22Z",
-    "databaseId": 52306616685,
-    "event": "schedule",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/virtualavr/actions/runs/52306616685",
-    "workflowName": "Renovate",
-    "repository": "pfichtner/virtualavr"
-  },
-  {
-    "conclusion": "success",
     "createdAt": "2026-12-28T12:35:12Z",
     "databaseId": 52296122528,
     "event": "schedule",
@@ -330,17 +473,6 @@
     "repository": "pfichtner/pfichtner-freetz"
   },
   {
-    "conclusion": "failure",
-    "createdAt": "2026-12-28T04:54:34Z",
-    "databaseId": 52227553987,
-    "event": "schedule",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/log4shell-hunter/actions/runs/52227553987",
-    "workflowName": "CodeQL",
-    "repository": "pfichtner/log4shell-hunter"
-  },
-  {
     "conclusion": "success",
     "createdAt": "2026-12-28T04:46:34Z",
     "databaseId": 52226613930,
@@ -348,17 +480,6 @@
     "headBranch": "dependabot/github_actions/codecov/codecov-action-7.2.0",
     "status": "completed",
     "url": "https://github.com/pfichtner/pacto/actions/runs/52226613930",
-    "workflowName": "Java CI with Maven",
-    "repository": "pfichtner/pacto"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-28T04:46:31Z",
-    "databaseId": 52226608206,
-    "event": "push",
-    "headBranch": "dependabot/github_actions/codecov/codecov-action-7.2.0",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/pacto/actions/runs/52226608206",
     "workflowName": "Java CI with Maven",
     "repository": "pfichtner/pacto"
   },
@@ -375,28 +496,6 @@
   },
   {
     "conclusion": "success",
-    "createdAt": "2026-12-28T04:45:45Z",
-    "databaseId": 52226515998,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/espressomachine/actions/runs/52226515998",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/espressomachine"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-28T04:45:45Z",
-    "databaseId": 52226515995,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/pacto/actions/runs/52226515995",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/pacto"
-  },
-  {
-    "conclusion": "success",
     "createdAt": "2026-12-28T04:11:23Z",
     "databaseId": 52222267490,
     "event": "schedule",
@@ -405,50 +504,6 @@
     "url": "https://github.com/pfichtner/mqtt-machine-state/actions/runs/52222267490",
     "workflowName": "CodeQL",
     "repository": "pfichtner/mqtt-machine-state"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-28T04:03:15Z",
-    "databaseId": 52221270035,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/mqtt-machine-state/actions/runs/52221270035",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/mqtt-machine-state"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-28T04:03:15Z",
-    "databaseId": 52221270038,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/mqtt-machine-state/actions/runs/52221270038",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/mqtt-machine-state"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-28T04:03:10Z",
-    "databaseId": 52221259897,
-    "event": "pull_request",
-    "headBranch": "dependabot/maven/demo/java/sketchtest/org.java-websocket-Java-WebSocket-1.6.1",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/virtualavr/actions/runs/52221259897",
-    "workflowName": "Docker Image CI",
-    "repository": "pfichtner/virtualavr"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-28T04:02:59Z",
-    "databaseId": 52221237518,
-    "event": "pull_request",
-    "headBranch": "dependabot/github_actions/codecov/codecov-action-7.2.0",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/log4shell-hunter/actions/runs/52221237518",
-    "workflowName": "Dependency Review",
-    "repository": "pfichtner/log4shell-hunter"
   },
   {
     "conclusion": "success",
@@ -463,17 +518,6 @@
   },
   {
     "conclusion": "success",
-    "createdAt": "2026-12-28T04:02:33Z",
-    "databaseId": 52221186017,
-    "event": "pull_request",
-    "headBranch": "dependabot/github_actions/codecov/codecov-action-7.2.0",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/testtypes/actions/runs/52221186017",
-    "workflowName": "Java CI with Maven",
-    "repository": "pfichtner/testtypes"
-  },
-  {
-    "conclusion": "success",
     "createdAt": "2026-12-28T03:27:11Z",
     "databaseId": 52216953546,
     "event": "pull_request",
@@ -482,71 +526,5 @@
     "url": "https://github.com/pfichtner/vaadoo/actions/runs/52216953546",
     "workflowName": "Java CI with Maven",
     "repository": "pfichtner/vaadoo"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-28T03:27:08Z",
-    "databaseId": 52216948519,
-    "event": "push",
-    "headBranch": "dependabot/maven/org.apache.maven.plugins-maven-enforcer-plugin-3.8.0",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/vaadoo/actions/runs/52216948519",
-    "workflowName": "Java CI with Maven",
-    "repository": "pfichtner/vaadoo"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-28T03:27:01Z",
-    "databaseId": 52216932103,
-    "event": "pull_request",
-    "headBranch": "dependabot/github_actions/codecov/codecov-action-7.2.0",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/vaadoo/actions/runs/52216932103",
-    "workflowName": "Java CI with Maven",
-    "repository": "pfichtner/vaadoo"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-27T10:45:45Z",
-    "databaseId": 52096913723,
-    "event": "schedule",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/52096913723",
-    "workflowName": "Update Freetz-NG Prerequisites",
-    "repository": "pfichtner/pfichtner-freetz"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-27T02:51:10Z",
-    "databaseId": 52046834778,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/usb-traffic-light-mqtt-bridge/actions/runs/52046834778",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/usb-traffic-light-mqtt-bridge"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-27T02:51:10Z",
-    "databaseId": 52046834798,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/usb-traffic-light-mqtt-bridge/actions/runs/52046834798",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/usb-traffic-light-mqtt-bridge"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-27T02:51:10Z",
-    "databaseId": 52046834813,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/usb-traffic-light-mqtt-bridge/actions/runs/52046834813",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/usb-traffic-light-mqtt-bridge"
   }
 ]
