@@ -1,6 +1,83 @@
 [
   {
     "conclusion": "success",
+    "createdAt": "2026-12-30T18:36:31Z",
+    "databaseId": 52814618330,
+    "event": "schedule",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/pfichtner-freetz-vagrantbox/actions/runs/52814618330",
+    "workflowName": "Update Vagrant Box",
+    "repository": "pfichtner/pfichtner-freetz-vagrantbox"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-30T12:11:44Z",
+    "databaseId": 52747321288,
+    "event": "schedule",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/virtualavr/actions/runs/52747321288",
+    "workflowName": "Renovate",
+    "repository": "pfichtner/virtualavr"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-30T11:22:45Z",
+    "databaseId": 52739639660,
+    "event": "schedule",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/52739639660",
+    "workflowName": "Update Freetz-NG Prerequisites",
+    "repository": "pfichtner/pfichtner-freetz"
+  },
+  {
+    "conclusion": "failure",
+    "createdAt": "2026-12-30T10:58:31Z",
+    "databaseId": 52735711094,
+    "event": "push",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/ar7json/actions/runs/52735711094",
+    "workflowName": "Build",
+    "repository": "pfichtner/ar7json"
+  },
+  {
+    "conclusion": "failure",
+    "createdAt": "2026-12-30T10:33:21Z",
+    "databaseId": 52731739176,
+    "event": "pull_request",
+    "headBranch": "dependabot/cargo/thiserror-2.0.24",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/ar7json/actions/runs/52731739176",
+    "workflowName": "Build",
+    "repository": "pfichtner/ar7json"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-30T10:32:29Z",
+    "databaseId": 52731600895,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/ar7json/actions/runs/52731600895",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/ar7json"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-30T10:32:29Z",
+    "databaseId": 52731601080,
+    "event": "dynamic",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/ar7json/actions/runs/52731601080",
+    "workflowName": "Dependabot Updates",
+    "repository": "pfichtner/ar7json"
+  },
+  {
+    "conclusion": "success",
     "createdAt": "2026-12-30T04:43:54Z",
     "databaseId": 52681178512,
     "event": "dynamic",
@@ -387,17 +464,6 @@
   {
     "conclusion": "success",
     "createdAt": "2026-12-29T04:02:00Z",
-    "databaseId": 52445544343,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/virtualavr/actions/runs/52445544343",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/virtualavr"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-29T04:02:00Z",
     "databaseId": 52445544352,
     "event": "dynamic",
     "headBranch": "main",
@@ -504,17 +570,6 @@
     "url": "https://github.com/pfichtner/mqtt-machine-state/actions/runs/52222267490",
     "workflowName": "CodeQL",
     "repository": "pfichtner/mqtt-machine-state"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-28T04:02:35Z",
-    "databaseId": 52221188921,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/52221188921",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/pfichtner-freetz"
   },
   {
     "conclusion": "success",
