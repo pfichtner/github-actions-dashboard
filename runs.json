@@ -1,6 +1,39 @@
 [
   {
     "conclusion": "success",
+    "createdAt": "2026-12-31T12:40:16Z",
+    "databaseId": 52966324413,
+    "event": "schedule",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/virtualavr/actions/runs/52966324413",
+    "workflowName": "Renovate",
+    "repository": "pfichtner/virtualavr"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-31T11:41:45Z",
+    "databaseId": 52958239591,
+    "event": "schedule",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/52958239591",
+    "workflowName": "Update Freetz-NG Prerequisites",
+    "repository": "pfichtner/pfichtner-freetz"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2026-12-31T09:59:52Z",
+    "databaseId": 52944085713,
+    "event": "push",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/vaadoo/actions/runs/52944085713",
+    "workflowName": "Java CI with Maven",
+    "repository": "pfichtner/vaadoo"
+  },
+  {
+    "conclusion": "success",
     "createdAt": "2026-12-31T04:43:50Z",
     "databaseId": 52903370907,
     "event": "dynamic",
@@ -251,17 +284,6 @@
     "url": "https://github.com/pfichtner/java-refactoring-mcp/actions/runs/52839956951",
     "workflowName": "ci",
     "repository": "pfichtner/java-refactoring-mcp"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-30T21:04:49Z",
-    "databaseId": 52839688048,
-    "event": "push",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/vaadoo/actions/runs/52839688048",
-    "workflowName": "Java CI with Maven",
-    "repository": "pfichtner/vaadoo"
   },
   {
     "conclusion": "success",
@@ -550,17 +572,6 @@
     "repository": "pfichtner/pfichtner-freetz"
   },
   {
-    "conclusion": "success",
-    "createdAt": "2026-12-30T04:01:59Z",
-    "databaseId": 52675649490,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/virtualavr/actions/runs/52675649490",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/virtualavr"
-  },
-  {
     "conclusion": "failure",
     "createdAt": "2026-12-29T12:29:48Z",
     "databaseId": 52520839783,
@@ -603,16 +614,5 @@
     "url": "https://github.com/pfichtner/mqtt-machine-state/actions/runs/52445614379",
     "workflowName": "Dependabot Updates",
     "repository": "pfichtner/mqtt-machine-state"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-29T04:02:07Z",
-    "databaseId": 52445559395,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/52445559395",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/pfichtner-freetz"
   }
 ]

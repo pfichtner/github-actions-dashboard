@@ -5,19 +5,6 @@
       "login": "app/dependabot"
     },
     "baseRefName": "main",
-    "createdAt": "2026-12-31T03:25:02Z",
-    "headRefName": "dependabot/maven/org.codehaus.mojo-flatten-maven-plugin-1.10.2",
-    "number": 167,
-    "title": "Bump org.codehaus.mojo:flatten-maven-plugin from 1.10.1 to 1.10.2",
-    "url": "https://github.com/pfichtner/vaadoo/pull/167",
-    "repository": "pfichtner/vaadoo"
-  },
-  {
-    "author": {
-      "is_bot": true,
-      "login": "app/dependabot"
-    },
-    "baseRefName": "main",
     "createdAt": "2026-12-25T03:24:33Z",
     "headRefName": "dependabot/maven/org.apache.maven.wrapper-maven-wrapper-3.4.0",
     "number": 164,
