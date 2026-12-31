@@ -5,76 +5,11 @@
       "login": "app/dependabot"
     },
     "baseRefName": "main",
-    "createdAt": "2026-12-28T04:46:29Z",
-    "headRefName": "dependabot/github_actions/codecov/codecov-action-7.2.0",
-    "number": 178,
-    "title": "Bump codecov/codecov-action from 7.1.1 to 7.2.0",
-    "url": "https://github.com/pfichtner/pacto/pull/178",
-    "repository": "pfichtner/pacto"
-  },
-  {
-    "author": {
-      "is_bot": true,
-      "login": "app/dependabot"
-    },
-    "baseRefName": "main",
-    "createdAt": "2026-12-28T04:03:05Z",
-    "headRefName": "dependabot/maven/demo/java/sketchtest/org.java-websocket-Java-WebSocket-1.6.1",
-    "number": 487,
-    "title": "Bump org.java-websocket:Java-WebSocket from 1.6.0 to 1.6.1 in /demo/java/sketchtest",
-    "url": "https://github.com/pfichtner/virtualavr/pull/487",
-    "repository": "pfichtner/virtualavr"
-  },
-  {
-    "author": {
-      "is_bot": true,
-      "login": "app/dependabot"
-    },
-    "baseRefName": "main",
-    "createdAt": "2026-12-28T04:02:55Z",
-    "headRefName": "dependabot/github_actions/codecov/codecov-action-7.2.0",
-    "number": 654,
-    "title": "build(deps): bump codecov/codecov-action from 7.1.1 to 7.2.0",
-    "url": "https://github.com/pfichtner/log4shell-hunter/pull/654",
-    "repository": "pfichtner/log4shell-hunter"
-  },
-  {
-    "author": {
-      "is_bot": true,
-      "login": "app/dependabot"
-    },
-    "baseRefName": "main",
-    "createdAt": "2026-12-28T04:02:28Z",
-    "headRefName": "dependabot/github_actions/codecov/codecov-action-7.2.0",
-    "number": 611,
-    "title": "Bump codecov/codecov-action from 7.1.1 to 7.2.0",
-    "url": "https://github.com/pfichtner/testtypes/pull/611",
-    "repository": "pfichtner/testtypes"
-  },
-  {
-    "author": {
-      "is_bot": true,
-      "login": "app/dependabot"
-    },
-    "baseRefName": "main",
-    "createdAt": "2026-12-28T03:27:07Z",
-    "headRefName": "dependabot/maven/org.apache.maven.plugins-maven-enforcer-plugin-3.8.0",
-    "number": 166,
-    "title": "Bump org.apache.maven.plugins:maven-enforcer-plugin from 3.7.0 to 3.8.0",
-    "url": "https://github.com/pfichtner/vaadoo/pull/166",
-    "repository": "pfichtner/vaadoo"
-  },
-  {
-    "author": {
-      "is_bot": true,
-      "login": "app/dependabot"
-    },
-    "baseRefName": "main",
-    "createdAt": "2026-12-28T03:26:56Z",
-    "headRefName": "dependabot/github_actions/codecov/codecov-action-7.2.0",
-    "number": 165,
-    "title": "Bump codecov/codecov-action from 7.1.1 to 7.2.0",
-    "url": "https://github.com/pfichtner/vaadoo/pull/165",
+    "createdAt": "2026-12-31T03:25:02Z",
+    "headRefName": "dependabot/maven/org.codehaus.mojo-flatten-maven-plugin-1.10.2",
+    "number": 167,
+    "title": "Bump org.codehaus.mojo:flatten-maven-plugin from 1.10.1 to 1.10.2",
+    "url": "https://github.com/pfichtner/vaadoo/pull/167",
     "repository": "pfichtner/vaadoo"
   },
   {
@@ -89,47 +24,6 @@
     "title": "Bump org.apache.maven.wrapper:maven-wrapper from 3.3.4 to 3.4.0",
     "url": "https://github.com/pfichtner/vaadoo/pull/164",
     "repository": "pfichtner/vaadoo"
-  },
-  {
-    "author": {
-      "id": "MDQ6VXNlcjE5NTg0ODU=",
-      "is_bot": false,
-      "login": "pfichtner",
-      "name": "Peter Fichtner"
-    },
-    "baseRefName": "main",
-    "createdAt": "2026-12-24T11:54:50Z",
-    "headRefName": "renovate/org.java-websocket-java-websocket-1.x",
-    "number": 486,
-    "title": "Update dependency org.java-websocket:Java-WebSocket to v1.6.1",
-    "url": "https://github.com/pfichtner/virtualavr/pull/486",
-    "repository": "pfichtner/virtualavr"
-  },
-  {
-    "author": {
-      "is_bot": true,
-      "login": "app/dependabot"
-    },
-    "baseRefName": "main",
-    "createdAt": "2026-12-19T01:22:08Z",
-    "headRefName": "dependabot/maven/io.modelcontextprotocol.sdk-mcp-2.2.1",
-    "number": 28,
-    "title": "chore(deps): bump io.modelcontextprotocol.sdk:mcp from 2.2.0 to 2.2.1",
-    "url": "https://github.com/pfichtner/java-refactoring-mcp/pull/28",
-    "repository": "pfichtner/java-refactoring-mcp"
-  },
-  {
-    "author": {
-      "is_bot": true,
-      "login": "app/dependabot"
-    },
-    "baseRefName": "main",
-    "createdAt": "2026-12-19T01:22:03Z",
-    "headRefName": "dependabot/maven/org.apache.maven.plugins-maven-surefire-plugin-3.7.0",
-    "number": 27,
-    "title": "chore(deps): bump org.apache.maven.plugins:maven-surefire-plugin from 3.6.1 to 3.7.0",
-    "url": "https://github.com/pfichtner/java-refactoring-mcp/pull/27",
-    "repository": "pfichtner/java-refactoring-mcp"
   },
   {
     "author": {
@@ -155,19 +49,6 @@
     "number": 25,
     "title": "chore(deps): bump org.eclipse.platform:org.eclipse.equinox.common from 3.21.0 to 3.21.100",
     "url": "https://github.com/pfichtner/java-refactoring-mcp/pull/25",
-    "repository": "pfichtner/java-refactoring-mcp"
-  },
-  {
-    "author": {
-      "is_bot": true,
-      "login": "app/dependabot"
-    },
-    "baseRefName": "main",
-    "createdAt": "2026-12-12T01:22:02Z",
-    "headRefName": "dependabot/maven/org.eclipse.platform-org.eclipse.text-3.14.900",
-    "number": 24,
-    "title": "chore(deps): bump org.eclipse.platform:org.eclipse.text from 3.14.800 to 3.14.900",
-    "url": "https://github.com/pfichtner/java-refactoring-mcp/pull/24",
     "repository": "pfichtner/java-refactoring-mcp"
   },
   {
