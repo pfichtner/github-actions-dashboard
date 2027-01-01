@@ -1,6 +1,61 @@
 [
   {
     "conclusion": "success",
+    "createdAt": "2027-01-01T13:07:53Z",
+    "databaseId": 53142815981,
+    "event": "schedule",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/virtualavr/actions/runs/53142815981",
+    "workflowName": "Renovate",
+    "repository": "pfichtner/virtualavr"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2027-01-01T11:55:24Z",
+    "databaseId": 53134899705,
+    "event": "schedule",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/53134899705",
+    "workflowName": "Update Freetz-NG Prerequisites",
+    "repository": "pfichtner/pfichtner-freetz"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2027-01-01T11:45:45Z",
+    "databaseId": 53133893471,
+    "event": "push",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/pacto/actions/runs/53133893471",
+    "workflowName": "Java CI with Maven",
+    "repository": "pfichtner/pacto"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2027-01-01T10:36:18Z",
+    "databaseId": 53126530092,
+    "event": "dynamic",
+    "headBranch": "gh-pages",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/pacto/actions/runs/53126530092",
+    "workflowName": "pages-build-deployment",
+    "repository": "pfichtner/pacto"
+  },
+  {
+    "conclusion": "success",
+    "createdAt": "2027-01-01T10:30:39Z",
+    "databaseId": 53125908089,
+    "event": "schedule",
+    "headBranch": "main",
+    "status": "completed",
+    "url": "https://github.com/pfichtner/pacto/actions/runs/53125908089",
+    "workflowName": "Mutation Testing",
+    "repository": "pfichtner/pacto"
+  },
+  {
+    "conclusion": "success",
     "createdAt": "2027-01-01T05:59:07Z",
     "databaseId": 53097615370,
     "event": "schedule",
@@ -97,28 +152,6 @@
     "url": "https://github.com/pfichtner/espressomachine/actions/runs/53091180230",
     "workflowName": "Dependabot Updates",
     "repository": "pfichtner/espressomachine"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2027-01-01T04:55:10Z",
-    "databaseId": 53091180130,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/pacto/actions/runs/53091180130",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/pacto"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2027-01-01T04:55:10Z",
-    "databaseId": 53091180192,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/pacto/actions/runs/53091180192",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/pacto"
   },
   {
     "conclusion": "success",
@@ -330,17 +363,6 @@
     "repository": "pfichtner/espressomachine"
   },
   {
-    "conclusion": "failure",
-    "createdAt": "2026-12-31T04:43:50Z",
-    "databaseId": 52903370170,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/pacto/actions/runs/52903370170",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/pacto"
-  },
-  {
     "conclusion": "success",
     "createdAt": "2026-12-31T04:02:35Z",
     "databaseId": 52898234456,
@@ -394,17 +416,6 @@
     "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/52898170861",
     "workflowName": "Dependabot Updates",
     "repository": "pfichtner/pfichtner-freetz"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-31T04:01:56Z",
-    "databaseId": 52898152393,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/virtualavr/actions/runs/52898152393",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/virtualavr"
   },
   {
     "conclusion": "success",
@@ -603,16 +614,5 @@
     "url": "https://github.com/pfichtner/mqtt-machine-state/actions/runs/52675718453",
     "workflowName": "Dependabot Updates",
     "repository": "pfichtner/mqtt-machine-state"
-  },
-  {
-    "conclusion": "success",
-    "createdAt": "2026-12-30T04:02:07Z",
-    "databaseId": 52675668163,
-    "event": "dynamic",
-    "headBranch": "main",
-    "status": "completed",
-    "url": "https://github.com/pfichtner/pfichtner-freetz/actions/runs/52675668163",
-    "workflowName": "Dependabot Updates",
-    "repository": "pfichtner/pfichtner-freetz"
   }
 ]
