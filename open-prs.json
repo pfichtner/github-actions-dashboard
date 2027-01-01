@@ -5,6 +5,19 @@
       "login": "app/dependabot"
     },
     "baseRefName": "main",
+    "createdAt": "2027-01-01T04:55:39Z",
+    "headRefName": "dependabot/maven/org.codehaus.mojo-flatten-maven-plugin-1.10.2",
+    "number": 179,
+    "title": "Bump org.codehaus.mojo:flatten-maven-plugin from 1.10.1 to 1.10.2",
+    "url": "https://github.com/pfichtner/pacto/pull/179",
+    "repository": "pfichtner/pacto"
+  },
+  {
+    "author": {
+      "is_bot": true,
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
     "createdAt": "2026-12-25T03:24:33Z",
     "headRefName": "dependabot/maven/org.apache.maven.wrapper-maven-wrapper-3.4.0",
     "number": 164,
