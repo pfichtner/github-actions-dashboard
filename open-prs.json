@@ -5,6 +5,19 @@
       "login": "app/dependabot"
     },
     "baseRefName": "main",
+    "createdAt": "2027-01-02T01:21:49Z",
+    "headRefName": "dependabot/maven/org.apache.maven.plugins-maven-failsafe-plugin-3.7.0",
+    "number": 29,
+    "title": "chore(deps): bump org.apache.maven.plugins:maven-failsafe-plugin from 3.6.1 to 3.7.0",
+    "url": "https://github.com/pfichtner/java-refactoring-mcp/pull/29",
+    "repository": "pfichtner/java-refactoring-mcp"
+  },
+  {
+    "author": {
+      "is_bot": true,
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
     "createdAt": "2026-12-25T03:24:33Z",
     "headRefName": "dependabot/maven/org.apache.maven.wrapper-maven-wrapper-3.4.0",
     "number": 164,
